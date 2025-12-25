@@ -1,0 +1,6 @@
+@echo off
+echo Installing dependencies...
+"C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe" -m pip install -r requirements.txt
+echo Starting Streamlit App...
+"C:\Users\Administrator\AppData\Local\Programs\Python\Python312\python.exe" -m streamlit run app.py
+pause

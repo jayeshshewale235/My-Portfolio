@@ -1,0 +1,32 @@
+/* Custom CSS for Portfolio */
+
+/* Project Card Styling */
+div.stContainer {
+    background-color: #262730;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #41444C;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+div.stContainer:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+    border-color: #FF4B4B;
+}
+
+/* Custom Link Styling in Cards */
+div.stContainer a {
+    text-decoration: none;
+    color: #FF4B4B;
+    font-weight: bold;
+}
+
+div.stContainer a:hover {
+    text-decoration: underline;
+}
+
+/* Sidebar Styling */
+section[data-testid="stSidebar"] {
+    background-color: #171920;
+}
